@@ -136,3 +136,34 @@ for (String str : sentence) {
     }
 }
 System.out.println("Number of occurrences of \"the\": " + count);
+```
+
+### ✦Question 5  
+Write the statements that display the string array name `sentence` in reverse order. Each string element must be displayed in reverse order as well.
+
+```java
+for (int i = sentence.length - 1; i >= 0; i--) {
+    for (int j = sentence[i].length() - 1; j >= 0; j--) {
+        System.out.print(sentence[i].charAt(j));
+    }
+    System.out.println();
+}
+```
+
+### ✦Question 6  
+Write the statements that generate 1 random integer within 0 – 255. Convert the number to binary and store the bit into an 8 bit array. Then, display the binary number.
+
+```java
+int number = (int) (Math.random() * 256);
+int[] binary = new int[8];
+int temp = number;
+for (int i = 7; i >= 0; i--) {
+    binary[i] = temp % 2;
+    temp /= 2;
+}
+System.out.print("Decimal: " + number + ", Binary: ");
+for (int i = 0; i < binary.length; i++) {
+    System.out.print(binary[i]);
+}
+System.out.println();
+```
